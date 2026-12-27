@@ -1,0 +1,5 @@
+Escenarios de la aventura
+* Campamento base.
+* Bosque de los Susurros.
+* Ruinas del templo.
+* Cámara subterránea.

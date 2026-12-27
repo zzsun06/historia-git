@@ -3,3 +3,4 @@ Personajes de la expedición
 * Marcos: arqueólogo.
 * Laura: historiadora.
 * David: fotógrafo.
+* Samuel: cartógrafo especializado en mapas antiguos.

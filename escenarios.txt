@@ -4,3 +4,4 @@ Escenarios de la aventura
 * Ruinas del templo.
 * Cámara subterránea.
 * Puerto abandonado.
+* Biblioteca de los secretos.

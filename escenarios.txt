@@ -3,3 +3,4 @@ Escenarios de la aventura
 * Bosque de los Susurros.
 * Ruinas del templo.
 * Cámara subterránea.
+* Puerto abandonado.
